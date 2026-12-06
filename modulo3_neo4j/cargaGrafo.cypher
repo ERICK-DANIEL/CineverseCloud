@@ -1,40 +1,62 @@
 // Restricciones de unicidad (DDL)
 CREATE CONSTRAINT user_id_unique IF NOT EXISTS
-FOR (u:User) REQUIRE u.id IS UNIQUE;
+FOR (u:User)
+REQUIRE u.id IS UNIQUE;
 
 CREATE CONSTRAINT movie_id_unique IF NOT EXISTS
-FOR (m:Movie) REQUIRE m.id IS UNIQUE;
+FOR (m:Movie)
+REQUIRE m.id IS UNIQUE;
 
 CREATE CONSTRAINT person_id_unique IF NOT EXISTS
-FOR (p:Person) REQUIRE p.id IS UNIQUE;
+FOR (p:Person)
+REQUIRE p.id IS UNIQUE;
 
 CREATE CONSTRAINT genre_nombre_unique IF NOT EXISTS
-FOR (g:Genre) REQUIRE g.nombre IS UNIQUE;
+FOR (g:Genre)
+REQUIRE g.nombre IS UNIQUE;
 
 // Carga reproducible de nodos y relaciones (DML con MERGE)
 // Usuarios (6)
-MERGE (u1:User {id: "USR-01"}) SET u1.nombre = "Ana López", u1.country = "MX"
-MERGE (u2:User {id: "USR-02"}) SET u2.nombre = "Carlos Méndez", u2.country = "MX"
-MERGE (u3:User {id: "USR-03"}) SET u3.nombre = "Sofía Ramírez", u3.country = "CO"
-MERGE (u4:User {id: "USR-04"}) SET u4.nombre = "Diego Torres", u4.country = "AR"
-MERGE (u5:User {id: "USR-05"}) SET u5.nombre = "Lucía Fernández", u5.country = "ES"
-MERGE (u6:User {id: "USR-06"}) SET u6.nombre = "Mateo Silva", u6.country = "CL"
+MERGE (u1:User {id: "USR-01"})
+SET u1.nombre = "Ana López", u1.country = "MX"
+MERGE (u2:User {id: "USR-02"})
+SET u2.nombre = "Carlos Méndez", u2.country = "MX"
+MERGE (u3:User {id: "USR-03"})
+SET u3.nombre = "Sofía Ramírez", u3.country = "CO"
+MERGE (u4:User {id: "USR-04"})
+SET u4.nombre = "Diego Torres", u4.country = "AR"
+MERGE (u5:User {id: "USR-05"})
+SET u5.nombre = "Lucía Fernández", u5.country = "ES"
+MERGE (u6:User {id: "USR-06"})
+SET u6.nombre = "Mateo Silva", u6.country = "CL"
 
 // Películas (6)
-MERGE (m1:Movie {id: "MOV-101"}) SET m1.titulo = "Duna: Parte Dos", m1.anio_estreno = 2024
-MERGE (m2:Movie {id: "MOV-102"}) SET m2.titulo = "Interestelar", m2.anio_estreno = 2014
-MERGE (m3:Movie {id: "MOV-103"}) SET m3.titulo = "Ex Machina", m3.anio_estreno = 2015
-MERGE (m4:Movie {id: "MOV-104"}) SET m4.titulo = "Parásitos", m4.anio_estreno = 2019
-MERGE (m5:Movie {id: "MOV-105"}) SET m5.titulo = "Spider-Man: A través del Spider-Verso", m5.anio_estreno = 2023
-MERGE (m6:Movie {id: "MOV-106"}) SET m6.titulo = "Jurassic World: Dominio", m6.anio_estreno = 2022
+MERGE (m1:Movie {id: "MOV-101"})
+SET m1.titulo = "Duna: Parte Dos", m1.anio_estreno = 2024
+MERGE (m2:Movie {id: "MOV-102"})
+SET m2.titulo = "Interestelar", m2.anio_estreno = 2014
+MERGE (m3:Movie {id: "MOV-103"})
+SET m3.titulo = "Ex Machina", m3.anio_estreno = 2015
+MERGE (m4:Movie {id: "MOV-104"})
+SET m4.titulo = "Parásitos", m4.anio_estreno = 2019
+MERGE (m5:Movie {id: "MOV-105"})
+SET m5.titulo = "Spider-Man: A través del Spider-Verso", m5.anio_estreno = 2023
+MERGE (m6:Movie {id: "MOV-106"})
+SET m6.titulo = "Jurassic World: Dominio", m6.anio_estreno = 2022
 
 // Directores (Person)
-MERGE (p1:Person {id: "PER-001"}) SET p1.nombre = "Denis Villeneuve"
-MERGE (p2:Person {id: "PER-002"}) SET p2.nombre = "Christopher Nolan"
-MERGE (p3:Person {id: "PER-003"}) SET p3.nombre = "Alex Garland"
-MERGE (p4:Person {id: "PER-004"}) SET p4.nombre = "Bong Joon-ho"
-MERGE (p5:Person {id: "PER-005"}) SET p5.nombre = "Joaquim Dos Santos"
-MERGE (p6:Person {id: "PER-006"}) SET p6.nombre = "Colin Trevorrow"
+MERGE (p1:Person {id: "PER-001"})
+SET p1.nombre = "Denis Villeneuve"
+MERGE (p2:Person {id: "PER-002"})
+SET p2.nombre = "Christopher Nolan"
+MERGE (p3:Person {id: "PER-003"})
+SET p3.nombre = "Alex Garland"
+MERGE (p4:Person {id: "PER-004"})
+SET p4.nombre = "Bong Joon-ho"
+MERGE (p5:Person {id: "PER-005"})
+SET p5.nombre = "Joaquim Dos Santos"
+MERGE (p6:Person {id: "PER-006"})
+SET p6.nombre = "Colin Trevorrow"
 
 // Géneros (Genre)
 MERGE (g1:Genre {nombre: "Sci-Fi"})
