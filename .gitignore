@@ -1,0 +1,19 @@
+# Entornos virtuales y Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Variables de entorno y credenciales
+.env
+.env.local
+
+# Node.js (por si se usa)
+node_modules/
+
+# BaseX y archivos temporales
+.basex*
+*.log
+.DS_Store
+Thumbs.db

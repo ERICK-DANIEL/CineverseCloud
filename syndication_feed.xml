@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo_sindicacion plataforma="CineVerse Cloud"
+                      generado_en="2026-12-05T15:00:00Z"
+                      version_esquema="2.1">
+    
+    <pelicula id="MOV-101" distribuidora="Warner Bros. Pictures" codigo_distribuidora="DIST-WB">
+        <titulo>Duna: Parte Dos</titulo>
+        <anio_estreno>2024</anio_estreno>
+        <duracion_minutos>166</duracion_minutos>
+        <calificacion_critica escala="10">8.8</calificacion_critica>
+        <sinopsis>Paul Atreides se une a Chani y a los Fremen mientras busca venganza contra los conspiradores que destruyeron a su familia.</sinopsis>
+        <generos>
+            <genero>Sci-Fi</genero>
+            <genero>Aventura</genero>
+            <genero>Drama</genero>
+        </generos>
+        <director id="PER-001" premio="Premio Canadian Screen a Mejor Dirección">Denis Villeneuve</director>
+        <reparto>
+            <actor id="PER-101" personaje="Paul Atreides">Timothée Chalamet</actor>
+            <actor id="PER-102" personaje="Chani">Zendaya</actor>
+            <actor id="PER-103" personaje="Lady Jessica">Rebecca Ferguson</actor>
+        </reparto>
+        <especificaciones_tecnicas>
+            <resolucion>4K-HDR</resolucion>
+            <codec_video>HEVC-10bit</codec_video>
+            <pistas_audio>
+                <pista idioma="en-US" formato="Dolby Atmos"/>
+                <pista idioma="es-MX" formato="Dolby Digital 5.1"/>
+                <pista idioma="fr-FR" formato="Dolby Digital 5.1"/>
+            </pistas_audio>
+            <subtitulos>
+                <subtitulo idioma="es-MX"/>
+                <subtitulo idioma="en-US"/>
+                <subtitulo idioma="pt-BR"/>
+            </subtitulos>
+        </especificaciones_tecnicas>
+        <metadatos_imax relacion_aspecto="1.43:1" certificado="true"/>
+    </pelicula>
+
+    <pelicula id="MOV-102" distribuidora="Paramount Pictures" codigo_distribuidora="DIST-PAR">
+        <titulo>Interestelar</titulo>
+        <anio_estreno>2014</anio_estreno>
+        <duracion_minutos>169</duracion_minutos>
+        <calificacion_critica escala="10">8.7</calificacion_critica>
+        <sinopsis>Un equipo de exploradores viaja a través de un agujero de gusano en el espacio en un intento por asegurar la supervivencia de la humanidad.</sinopsis>
+        <generos>
+            <genero>Sci-Fi</genero>
+            <genero>Drama</genero>
+            <genero>Aventura</genero>
+        </generos>
+        <director id="PER-002" premio="Óscar a Mejor Dirección">Christopher Nolan</director>
+        <reparto>
+            <actor id="PER-104" personaje="Cooper">Matthew McConaughey</actor>
+            <actor id="PER-105" personaje="Brand">Anne Hathaway</actor>
+            <actor id="PER-106" personaje="Murph">Jessica Chastain</actor>
+        </reparto>
+        <especificaciones_tecnicas>
+            <resolucion>4K-HDR</resolucion>
+            <codec_video>HEVC-10bit</codec_video>
+            <pistas_audio>
+                <pista idioma="en-US" formato="DTS-HD MA 5.1"/>
+                <pista idioma="es-MX" formato="Dolby Digital 5.1"/>
+                <pista idioma="es-ES" formato="Dolby Digital 5.1"/>
+            </pistas_audio>
+            <subtitulos>
+                <subtitulo idioma="es-MX"/>
+                <subtitulo idioma="en-US"/>
+            </subtitulos>
+        </especificaciones_tecnicas>
+        <!-- Metadatos heterogéneos propios de Paramount -->
+        <reestreno_cines aniversario="10mo" formato_pelicula="70mm"/>
+    </pelicula>
+
+    <pelicula id="MOV-103" distribuidora="A24 Films" codigo_distribuidora="DIST-A24">
+        <titulo>Ex Machina</titulo>
+        <anio_estreno>2015</anio_estreno>
+        <duracion_minutos>108</duracion_minutos>
+        <calificacion_critica escala="10">7.8</calificacion_critica>
+        <sinopsis>Un joven programador es seleccionado para participar en un experimento innovador de inteligencia artificial evaluando a un androide humanoide.</sinopsis>
+        <generos>
+            <genero>Sci-Fi</genero>
+            <genero>Suspenso</genero>
+        </generos>
+        <director id="PER-003">Alex Garland</director>
+        <reparto>
+            <actor id="PER-107" personaje="Ava">Alicia Vikander</actor>
+            <actor id="PER-108" personaje="Caleb">Domhnall Gleeson</actor>
+            <actor id="PER-109" personaje="Nathan">Oscar Isaac</actor>
+        </reparto>
+        <especificaciones_tecnicas>
+            <resolucion>4K-HDR</resolucion>
+            <codec_video>AV1</codec_video>
+            <pistas_audio>
+                <pista idioma="en-US" formato="DTS:X"/>
+                <pista idioma="fr-FR" formato="Dolby Digital 5.1"/>
+            </pistas_audio>
+            <subtitulos>
+                <subtitulo idioma="es-MX"/>
+                <subtitulo idioma="en-US"/>
+                <subtitulo idioma="fr-FR"/>
+            </subtitulos>
+        </especificaciones_tecnicas>
+        <selecciones_festivales>
+            <festival anio="2015" seleccion_oficial="true">Festival de Cine SXSW</festival>
+        </selecciones_festivales>
+    </pelicula>
+
+    <pelicula id="MOV-104" distribuidora="NEON" codigo_distribuidora="DIST-NEON">
+        <titulo>Parásitos</titulo>
+        <anio_estreno>2019</anio_estreno>
+        <duracion_minutos>132</duracion_minutos>
+        <calificacion_critica escala="10">9.2</calificacion_critica>
+        <sinopsis>La codicia y la discriminación de clase amenazan la recién formada relación simbiótica entre la adinerada familia Park y el humilde clan Kim.</sinopsis>
+        <generos>
+            <genero>Suspenso</genero>
+            <genero>Drama</genero>
+            <genero>Comedia</genero>
+        </generos>
+        <director id="PER-004" premio="Óscar a Mejor Dirección">Bong Joon-ho</director>
+        <reparto>
+            <actor id="PER-110" personaje="Kim Ki-taek">Song Kang-ho</actor>
+            <actor id="PER-111" personaje="Park Dong-ik">Lee Sun-kyun</actor>
+            <actor id="PER-112" personaje="Choi Yeon-gyo">Cho Yeo-jeong</actor>
+        </reparto>
+        <especificaciones_tecnicas>
+            <resolucion>4K-HDR</resolucion>
+            <codec_video>HEVC-10bit</codec_video>
+            <pistas_audio>
+                <pista idioma="ko-KR" formato="Dolby Atmos"/>
+                <pista idioma="es-MX" formato="Estéreo 2.0"/>
+                <pista idioma="en-US" formato="Dolby Digital 5.1"/>
+            </pistas_audio>
+            <subtitulos>
+                <subtitulo idioma="es-MX"/>
+                <subtitulo idioma="en-US"/>
+                <subtitulo idioma="ko-KR"/>
+            </subtitulos>
+        </especificaciones_tecnicas>
+        <derechos_internacionales titulo_original="Gisaengchung" pais_origen="KR" palma_de_oro="true"/>
+    </pelicula>
+
+    <pelicula id="MOV-105" distribuidora="Sony Pictures Animation" codigo_distribuidora="DIST-SONY">
+        <titulo>Spider-Man: A través del Spider-Verso</titulo>
+        <anio_estreno>2023</anio_estreno>
+        <duracion_minutos>140</duracion_minutos>
+        <calificacion_critica escala="10">8.6</calificacion_critica>
+        <sinopsis>Miles Morales se lanza a través del Multiverso, donde encuentra a un equipo de Spider-Personas encargadas de proteger su propia existencia.</sinopsis>
+        <generos>
+            <genero>Animación</genero>
+            <genero>Sci-Fi</genero>
+            <genero>Acción</genero>
+        </generos>
+        <director id="PER-005" premio="Premio Annie a Mejor Dirección">Joaquim Dos Santos</director>
+        <reparto>
+            <actor id="PER-113" personaje="Miles Morales">Shameik Moore</actor>
+            <actor id="PER-114" personaje="Gwen Stacy">Hailee Steinfeld</actor>
+            <actor id="PER-109" personaje="Miguel O'Hara">Oscar Isaac</actor>
+        </reparto>
+        <especificaciones_tecnicas>
+            <resolucion>4K-HDR</resolucion>
+            <codec_video>HEVC-10bit</codec_video>
+            <pistas_audio>
+                <pista idioma="en-US" formato="Dolby Atmos"/>
+                <pista idioma="es-MX" formato="Dolby Atmos"/>
+                <pista idioma="pt-BR" formato="Dolby Digital 5.1"/>
+            </pistas_audio>
+            <subtitulos>
+                <subtitulo idioma="es-MX"/>
+                <subtitulo idioma="en-US"/>
+                <subtitulo idioma="pt-BR"/>
+            </subtitulos>
+        </especificaciones_tecnicas>
+        <especificaciones_animacion estilos_fps="12fps/24fps" estudio="Sony Pictures Imageworks"/>
+    </pelicula>
+
+    <pelicula id="MOV-106" distribuidora="Universal Pictures" codigo_distribuidora="DIST-UNI">
+        <titulo>Jurassic World: Dominio</titulo>
+        <anio_estreno>2022</anio_estreno>
+        <duracion_minutos>147</duracion_minutos>
+        <calificacion_critica escala="10">6.4</calificacion_critica>
+        <sinopsis>Cuatro años después de la destrucción de Isla Nublar, los dinosaurios ahora viven y cazan junto a los humanos en todo el mundo.</sinopsis>
+        <generos>
+            <genero>Sci-Fi</genero>
+            <genero>Acción</genero>
+            <genero>Aventura</genero>
+        </generos>
+        <director id="PER-006">Colin Trevorrow</director>
+        <reparto>
+            <actor id="PER-115" personaje="Owen Grady">Chris Pratt</actor>
+            <actor id="PER-116" personaje="Claire Dearing">Bryce Dallas Howard</actor>
+            <actor id="PER-117" personaje="Ellie Sattler">Laura Dern</actor>
+        </reparto>
+        <especificaciones_tecnicas>
+            <resolucion>4K-SDR</resolucion>
+            <codec_video>H.264</codec_video>
+            <pistas_audio>
+                <pista idioma="en-US" formato="DTS:X"/>
+                <pista idioma="es-MX" formato="Dolby Digital 5.1"/>
+            </pistas_audio>
+            <subtitulos>
+                <subtitulo idioma="es-MX"/>
+                <subtitulo idioma="en-US"/>
+            </subtitulos>
+        </especificaciones_tecnicas>
+        <restricciones_regionales drm="Widevine-L1" vencimiento_licencia="2028-12-31"/>
+    </pelicula>
+
+    <pelicula id="MOV-107" distribuidora="Stone Quarry Productions" codigo_distribuidora="DIST-SQ">
+        <titulo>Rebel Moon: Parte Uno</titulo>
+        <anio_estreno>2023</anio_estreno>
+        <duracion_minutos>134</duracion_minutos>
+        <calificacion_critica escala="10">5.6</calificacion_critica>
+        <sinopsis>Cuando un asentamiento pacífico en una luna lejana se ve amenazado por un ejército tiránico, una misteriosa forastera se convierte en su mayor esperanza.</sinopsis>
+        <generos>
+            <genero>Sci-Fi</genero>
+            <genero>Acción</genero>
+        </generos>
+        <director id="PER-007">Zack Snyder</director>
+        <reparto>
+            <actor id="PER-118" personaje="Kora">Sofia Boutella</actor>
+            <actor id="PER-119" personaje="Titus">Djimon Hounsou</actor>
+            <actor id="PER-120" personaje="Atticus Noble">Ed Skrein</actor>
+        </reparto>
+        <especificaciones_tecnicas>
+            <resolucion>1080p</resolucion>
+            <codec_video>H.264</codec_video>
+            <pistas_audio>
+                <pista idioma="en-US" formato="Dolby Digital Plus 5.1"/>
+                <pista idioma="es-MX" formato="Dolby Digital 5.1"/>
+            </pistas_audio>
+            <subtitulos>
+                <subtitulo idioma="es-MX"/>
+                <subtitulo idioma="en-US"/>
+            </subtitulos>
+        </especificaciones_tecnicas>
+        <ventana_streaming exclusivo="true" nivel="estandar"/>
+    </pelicula>
+
+</catalogo_sindicacion>
