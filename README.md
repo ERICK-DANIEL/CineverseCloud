@@ -20,8 +20,16 @@ CineverseCloud/
 ├── modulo3_neo4j/
 │   ├── cargaGrafo.cypher
 │   └── consultasCypher.cypher
-└── modulo4_distribucion/
-    └── analisisTecnico.md
+├── modulo4_distribucion/
+│   └── analisisTecnico.md
+├── modulo5_integracion/
+│   ├── integracion.py
+│   └── requirements.txt
+└── evidencias/
+    ├── mongo_explain_executionStats.txt
+    ├── modulo5_integracion_output.txt
+    ├── ss-20261205-202326.png
+    └── ss-20261205-202354.png
 ```
 
 ## Requisitos (Arch Linux + fish)
@@ -116,3 +124,42 @@ docker run -d --name cineverse-neo4j \
 ## Módulo 4: Distribución, Escalabilidad y Teorema CAP
 
 Análisis técnico escrito en `modulo4_distribucion/analisisTecnico.md` (comparativa de Shard Key, diagrama y funcionamiento de Replica Set de 3 nodos y Matriz CAP).
+
+---
+
+## Módulo 5: Integración Funcional End-to-End
+
+Script en Python (`modulo5_integracion/integracion.py`) que lee una película desde `syndication_feed.xml`, la inserta/actualiza en MongoDB (`cineverse_db.media_catalog`), sincroniza su nodo y relaciones en Neo4j (`cineverse_graph`) y ejecuta la consulta de recomendación social en consola.
+
+### Instalar dependencias (dentro de `.venv`)
+
+```fish
+pip install -r modulo5_integracion/requirements.txt
+```
+
+### Ejecutar integración local (Docker)
+
+Por defecto se conecta a `mongodb://localhost:27017/` y `bolt://localhost:7687` (`neo4j` / `cineverse123`):
+
+```fish
+python modulo5_integracion/integracion.py --movie-id MOV-107 --user-id USR-01
+```
+
+### Variables de entorno opcionales (Atlas / AuraDB)
+
+```fish
+set -x MONGO_URI "mongodb+srv://<usuario>:<password>@<cluster>.mongodb.net/"
+set -x NEO4J_URI "neo4j+s://<instancia>.databases.neo4j.io"
+set -x NEO4J_USER "neo4j"
+set -x NEO4J_PASSWORD "<password>"
+
+python modulo5_integracion/integracion.py --movie-id MOV-107 --user-id USR-01
+```
+
+---
+
+## Evidencias de Ejecución
+
+- `evidencias/mongo_explain_executionStats.txt`: salida de `explain('executionStats')` mostrando la transición de `COLLSCAN` a `IXSCAN` (`idx_country_user`).
+- `evidencias/ss-20261205-202326.png` y `evidencias/ss-20261205-202354.png`: capturas del plan `PROFILE` en Neo4j para recomendación social y `shortestPath()`.
+- `evidencias/modulo5_integracion_output.txt`: salida de consola de la ejecución End-to-End del Módulo 5.
